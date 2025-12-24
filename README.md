@@ -44,10 +44,10 @@ Blackbuck
 ## Requirements
 
 *   Python 3.6+
-*   Pandas (Data manipulation)
-*   NumPy (Numerical calculations)
-*   TensorFlow/Keras or PyTorch (LSTM implementation)
-*   OpenCV (Video processing)
+*   Pandas
+*   NumPy
+*   TensorFlow/Keras
+*   OpenCV
 
 ## Usage
 
