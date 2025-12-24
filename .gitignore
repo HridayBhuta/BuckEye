@@ -1,0 +1,14 @@
+# IDE Settings
+.vscode/
+
+# Virtual Environments
+.venv/
+
+# Python Bytecode
+__pycache__/
+
+# Personal Files
+Project Docs/
+Data/
+Papers/
+join.py
